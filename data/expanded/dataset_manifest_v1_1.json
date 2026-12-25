@@ -1,0 +1,40 @@
+{
+    "dataset_name": "Bateriku Synthetic Warranty Claims",
+    "dataset_version": "1.1.0",
+    "parent_dataset_version": "1.0.0",
+    "source": "MCI1014 Assignment 2",
+    "data_classification": "Synthetic",
+    "file_name": "warranty_claims_v1_1.csv",
+    "file_path": "data/expanded/warranty_claims_v1_1.csv",
+    "original_records": 6,
+    "new_synthetic_records": 294,
+    "total_records": 300,
+    "total_columns": 6,
+    "columns": [
+        "claim_id",
+        "battery_brand",
+        "warranty_months",
+        "battery_age_months",
+        "inspection_status",
+        "claim_status"
+    ],
+    "file_size_bytes": 11448,
+    "sha256_checksum": "febafa364c97be451007dfa32bf884b35ccf52e8cc79fcfb805a7c80f885a7b6",
+    "parent_sha256_checksum": "0704ac8bba62a5d550656027856c19f86ef8217e0e174e10c3044022da26a2de",
+    "data_contract": {
+        "file_name": "warranty_claims_v1.json",
+        "version": "1.0.0",
+        "sha256_checksum": "fbb78a90cdff341be3da5cb4e0c8344d1c5b409527dd6c883fce5abdf0b54e70"
+    },
+    "class_distribution": {
+        "Rejected": 134,
+        "Approved": 106,
+        "Pending": 60
+    },
+    "change_description": "Expanded the original dataset from 6 to 300 records by adding 294 synthetic records without modifying the original records.",
+    "validation_status": "PASS",
+    "original_records_preserved": "PASS",
+    "approval_status": "Pending Approval",
+    "random_seed": 42,
+    "generated_at": "2026-12-25T04:06:15.545549+00:00"
+}
