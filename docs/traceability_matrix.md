@@ -68,6 +68,8 @@ the MLOps lifecycle.
 - OPEN: Unresolved risk remains.
 - CONDITIONAL GO: Restricted academic simulation only.
 - NO-GO: Production deployment is prohibited.
+- EVALUATED: Model performance has been evaluated using synthetic testing data.
+- SIMULATED: The activity has been demonstrated in a controlled academic simulation environment without actual production execution.
 
 ## 5. Governance and Release Conditions
 
@@ -86,12 +88,23 @@ the MLOps lifecycle.
 
 ## 6. Final Traceability Summary
 
-- Total mapped requirements: 26
+- Traceability Matrix ID: RTM-001
+- Total mapped requirements: 28
 - Selected model: Decision Tree Classifier v1.0.0
+- Dataset version: 1.1.0
+- Data contract version: 1.0.0
+- Model package: PKG-001
 - Model verification: PASS
+- Deployment simulation: DEP-001
+- Monitoring simulation: MON-001
+- Recovery strategy: REC-001
+- Final governance decision: GOV-005
+- Active production blockers: 9
 - Academic simulation: CONDITIONAL GO
 - Production deployment: NO-GO
 - Human verification: Required
+- Manual fallback: Required
+- Data classification: Synthetic
 
 ## 7. Conclusion
 
