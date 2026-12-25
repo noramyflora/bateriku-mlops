@@ -36,7 +36,7 @@ the MLOps lifecycle.
 | REQ-005 | Maintain dataset versions | Poor reproducibility | Versioned synthetic dataset | [Data](../data/) | DOCUMENTED |
 | REQ-006 | Develop baseline model | No reference performance | Decision Tree Classifier | [Baseline Model](../models/baseline/) | ARTIFACT AVAILABLE |
 | REQ-007 | Develop candidate model | Uncontrolled model changes | Random Forest Classifier | [Candidate Model](../models/candidate/) | ARTIFACT AVAILABLE |
-| REQ-008 | Evaluate model performance | Poor prediction quality | Model evaluation and comparison | [Evaluation](../evaluation/) | REVIEW REQUIRED |
+| REQ-008 | Evaluate model performance | Poor prediction quality | Model evaluation and comparison | [Evaluation](../evaluation/) | EVALUATED |
 | REQ-009 | Require model approval | Unauthorized model promotion | Simulated approval MAP-001 | [Model Approval](model_approval.md) | DOCUMENTED |
 | REQ-010 | Maintain model registry | Incorrect model version | Versioned model registry | [Model Registry](../registry/) | DOCUMENTED |
 | REQ-011 | Package selected model | Missing model dependencies | Verified model package PKG-001 | [Model Packaging](../packaging/) | PASS |
@@ -44,8 +44,8 @@ the MLOps lifecycle.
 | REQ-013 | Verify input and output | Invalid inference data | Input and output compliance checks | [Compliance Report](../verification/input_output_compliance_report.csv) | PASS |
 | REQ-014 | Verify minimum model quality | Unacceptable model performance | Minimum metric thresholds | [Quality Report](../verification/minimum_model_quality_report.csv) | PASS |
 | REQ-015 | Handle controlled failures | Invalid or failed predictions | Manual verification fallback | [Failure Verification](../verification/controlled_failure_verification_report.csv) | PASS |
-| REQ-016 | Define monitoring controls | Undetected performance degradation | Monitoring documentation | [Monitoring](../monitoring/) | REVIEW REQUIRED |
-| REQ-017 | Define recovery controls | Service disruption | Recovery and rollback documentation | [Recovery](../recovery/) | REVIEW REQUIRED |
+| REQ-016 | Define monitoring controls | Undetected performance degradation | Monitoring documentation | [Monitoring](../monitoring/) | SIMULATED |
+| REQ-017 | Define recovery controls | Service disruption | Recovery and rollback documentation | [Recovery](../recovery/) | SIMULATED |
 | REQ-018 | Maintain testing evidence | Undetected software defects | Testing artifacts | [Testing](../testing/) | REVIEW REQUIRED |
 | REQ-019 | Assess fairness | Unfair claim recommendations | Fairness and critical-class assessment | [Fairness Report](../governance/fairness_critical_class_report.csv) | NOT FULLY VERIFIED |
 | REQ-020 | Identify foreseeable harm | Customer and business harm | Risk identification and mitigation | [Harm and Misuse Report](../governance/foreseeable_harm_misuse_report.csv) | MITIGATION DEFINED |
@@ -55,6 +55,8 @@ the MLOps lifecycle.
 | REQ-024 | Document model limitations | Misinterpretation of model capability | Model Card | [Model Card](model_card.md) | DOCUMENTED |
 | REQ-025 | Assess final model readiness | Release of unverified model | Final verification assessment | [Readiness Decision](../verification/model_readiness_decision.json) | CONDITIONAL GO |
 | REQ-026 | Control production release | Unsafe real-world deployment | Final governance decision | [Final Release Decision](../governance/final_release_decision.json) | NO-GO |
+| REQ-027 | Simulate controlled model deployment | Unauthorized or unsafe model deployment | Controlled academic deployment simulation DEP-001 | [Deployment Evidence](../deployment/) | SIMULATED |
+| REQ-028 | Document AI tool usage | Undisclosed AI assistance | AI use declaration | [AI Use Declaration](ai_use_declaration.md) | DOCUMENTED |
 
 ## 4. Traceability Status Definitions
 
