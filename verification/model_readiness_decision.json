@@ -1,0 +1,68 @@
+{
+    "verification_id": "VER-006",
+    "project": "Bateriku Warranty Claim Management System",
+    "package_id": "PKG-001",
+    "package_version": "1.0.0",
+    "model": "Decision Tree Classifier",
+    "model_version": "1.0.0",
+    "dataset_version": "1.1.0",
+    "inference_contract": "INF-001",
+    "data_classification": "Synthetic",
+    "environment": "Academic Simulation",
+    "verification_results": [
+        {
+            "Verification ID": "VER-001",
+            "Verification Area": "Clean-Process Model Loading",
+            "Evidence Source": "Observed Colab Output",
+            "Verification Status": "PASS"
+        },
+        {
+            "Verification ID": "VER-002",
+            "Verification Area": "Input and Output Contract Compliance",
+            "Evidence Source": "input_output_compliance_report.csv",
+            "Verification Status": "PASS"
+        },
+        {
+            "Verification ID": "VER-003",
+            "Verification Area": "Minimum Model Quality Verification",
+            "Evidence Source": "minimum_model_quality_report.csv",
+            "Verification Status": "PASS"
+        },
+        {
+            "Verification ID": "VER-004",
+            "Verification Area": "Controlled Failure Verification",
+            "Evidence Source": "controlled_failure_verification_report.csv",
+            "Verification Status": "PASS"
+        },
+        {
+            "Verification ID": "VER-005",
+            "Verification Area": "Responsible AI and Human Oversight",
+            "Evidence Source": "responsible_ai_assessment_report.csv",
+            "Verification Status": "PASS"
+        }
+    ],
+    "total_verification_areas": 5,
+    "passed_areas": 5,
+    "failed_areas": 0,
+    "overall_verification_status": "PASS",
+    "readiness_decision": "CONDITIONALLY READY FOR ACADEMIC SIMULATION",
+    "governance_controls": {
+        "human_verification_required": true,
+        "final_decision_authority": "Human Reviewer",
+        "automatic_claim_approval": false,
+        "automatic_claim_rejection": false,
+        "automatic_retraining": false,
+        "automatic_rollback": false,
+        "automatic_promotion": false,
+        "production_deployment_allowed": false
+    },
+    "limitations": [
+        "Model was developed using synthetic data.",
+        "Real-world reliability has not been verified.",
+        "Fairness assessment has not been completed.",
+        "Prediction confidence does not guarantee accuracy.",
+        "Human verification is required.",
+        "Production deployment is not allowed."
+    ],
+    "generated_at": "2026-12-25T07:47:10.595728+00:00"
+}

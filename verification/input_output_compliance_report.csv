@@ -1,0 +1,9 @@
+Check ID,Validation Check,Expected Result,Actual Result,Status
+IOC-001,Input Feature Names,True,True,PASS
+IOC-002,Input Feature Count,True,True,PASS
+IOC-003,Missing Value Check,True,True,PASS
+IOC-004,Preprocessing Compatibility,True,True,PASS
+IOC-005,Prediction Output Class,True,True,PASS
+IOC-006,Model Class Compatibility,True,True,PASS
+IOC-007,Confidence Range,True,True,PASS
+IOC-008,Probability Sum,True,True,PASS

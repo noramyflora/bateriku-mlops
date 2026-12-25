@@ -1,0 +1,5 @@
+Check ID,Quality Metric,Minimum Threshold,Actual Result,Status
+MQV-001,Accuracy,0.8,1.0,PASS
+MQV-002,Weighted F1-score,0.8,1.0,PASS
+MQV-003,Macro F1-score,0.8,1.0,PASS
+MQV-004,Rejected Claim Recall,0.8,1.0,PASS

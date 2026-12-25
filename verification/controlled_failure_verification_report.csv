@@ -1,0 +1,7 @@
+Test ID,Scenario,Expected Result,Actual Result,Prediction,Fallback Action,Error,Test Status
+CFV-001,Valid Input,Accepted,Accepted,Approved,Not Required,,PASS
+CFV-002,Missing Required Feature,Rejected,Rejected,,Manual Warranty Verification,Missing features: ['battery_brand'],PASS
+CFV-003,Missing Input Value,Rejected,Rejected,,Manual Warranty Verification,Missing input values,PASS
+CFV-004,Invalid Data Type,Rejected,Rejected,,Manual Warranty Verification,Invalid data type: warranty_months,PASS
+CFV-005,Negative Numerical Value,Rejected,Rejected,,Manual Warranty Verification,Negative value: battery_age_months,PASS
+CFV-006,Simulated Model Failure,Rejected,Rejected,,Manual Warranty Verification,Simulated inference failure,PASS

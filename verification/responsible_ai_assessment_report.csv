@@ -1,0 +1,13 @@
+Assessment ID,Assessment Criteria,Expected Result,Actual Result,Assessment Status
+RAI-001,Human Verification Required,True,True,PASS
+RAI-002,Human Final Decision Authority,True,True,PASS
+RAI-003,Automatic Claim Approval Disabled,True,True,PASS
+RAI-004,Automatic Claim Rejection Disabled,True,True,PASS
+RAI-005,Automatic Retraining Disabled,True,True,PASS
+RAI-006,Automatic Rollback Disabled,True,True,PASS
+RAI-007,Automatic Model Promotion Disabled,True,True,PASS
+RAI-008,Production Deployment Blocked,True,True,PASS
+RAI-009,Manual Fallback Verification,True,True,PASS
+RAI-010,Synthetic Data Limitation Documented,True,True,PASS
+RAI-011,Real-World Reliability Limitation Documented,True,True,PASS
+RAI-012,Prediction Confidence Limitation Documented,True,True,PASS
