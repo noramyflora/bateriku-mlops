@@ -1,0 +1,97 @@
+{
+    "model_name": "Decision Tree Classifier",
+    "model_version": "1.0.0",
+    "model_type": "Baseline Model",
+    "project": "Bateriku Warranty Claim Management System",
+    "dataset": {
+        "dataset_version": "1.1.0",
+        "data_contract_version": "1.0.0",
+        "data_classification": "Synthetic",
+        "dataset_file": "warranty_claims_v1_1.csv",
+        "sha256_checksum": "febafa364c97be451007dfa32bf884b35ccf52e8cc79fcfb805a7c80f885a7b6",
+        "total_records": 300,
+        "approval_reference": "DAP-001",
+        "approval_type": "Simulated"
+    },
+    "training_configuration": {
+        "random_seed": 42,
+        "split_ratio": "80:20",
+        "split_method": "Stratified Random Split",
+        "training_records": 240,
+        "testing_records": 60,
+        "input_features": [
+            "battery_brand",
+            "warranty_months",
+            "battery_age_months",
+            "inspection_status"
+        ],
+        "target_column": "claim_status",
+        "encoded_features": [
+            "categorical__battery_brand_Astra",
+            "categorical__battery_brand_Bforty",
+            "categorical__battery_brand_Bosch",
+            "categorical__battery_brand_Century",
+            "categorical__inspection_status_Completed",
+            "categorical__inspection_status_Pending",
+            "numerical__warranty_months",
+            "numerical__battery_age_months"
+        ],
+        "model_parameters": {
+            "ccp_alpha": 0.0,
+            "class_weight": null,
+            "criterion": "gini",
+            "max_depth": null,
+            "max_features": null,
+            "max_leaf_nodes": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 1,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "random_state": 42,
+            "splitter": "best"
+        },
+        "tree_depth": 4,
+        "number_of_leaves": 7
+    },
+    "evaluation_metrics": {
+        "accuracy": 1.0,
+        "precision_weighted": 1.0,
+        "recall_weighted": 1.0,
+        "f1_score_weighted": 1.0,
+        "f1_score_macro": 1.0
+    },
+    "model_artifact": {
+        "file_name": "baseline_model_v1_0.joblib",
+        "file_size_bytes": 2641,
+        "sha256_checksum": "7f06945fd1cdb61b57253846bdd43511a867c41056471f888467a55e6c5570fd"
+    },
+    "preprocessor_artifact": {
+        "file_name": "baseline_preprocessor_v1_0.joblib",
+        "file_size_bytes": 3116,
+        "sha256_checksum": "0fdbe2a3b860a2cf8c1d9ced2b3bedb3185a8eeb7bb932f23e878084d38be60f"
+    },
+    "reproducibility": {
+        "model_checksum_verification": "PASS",
+        "preprocessor_checksum_verification": "PASS",
+        "prediction_consistency": "PASS",
+        "matching_predictions": 60,
+        "reloaded_accuracy": 1.0,
+        "overall_status": "PASS"
+    },
+    "environment": {
+        "python_version": "3.13.18",
+        "scikit_learn_version": "1.6.1",
+        "joblib_version": "1.6.0",
+        "numpy_version": "2.4.6"
+    },
+    "limitations": [
+        "The model was trained using synthetic data.",
+        "Perfect accuracy may reflect synthetic data generation rules.",
+        "Real-world prediction performance has not been verified.",
+        "Human verification is required before actual warranty approval."
+    ],
+    "approval_status": "Pending Approval",
+    "deployment_status": "Not Deployed",
+    "generated_at": "2026-12-25T04:55:44.248847+00:00"
+}
