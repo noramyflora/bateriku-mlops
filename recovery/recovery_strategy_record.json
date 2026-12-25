@@ -1,0 +1,118 @@
+{
+    "strategy_id": "REC-001",
+    "monitoring_reference": "MON-001",
+    "deployment_reference": "DEP-001",
+    "model_approval_reference": "MAP-001",
+    "retraining_reference": "RT-001",
+    "rollback_reference": "RB-001",
+    "project": "Bateriku Warranty Claim Management System",
+    "model_name": "Decision Tree Classifier",
+    "model_version": "1.0.0",
+    "dataset_version": "1.1.0",
+    "data_contract_version": "1.0.0",
+    "environment": "Academic Simulation",
+    "data_classification": "Synthetic",
+    "recovery_decisions": [
+        {
+            "Alert ID": "ALT-001",
+            "Scenario": "Performance Degradation",
+            "Suspected Cause": "Possible model performance deterioration",
+            "Priority": "High",
+            "Proposed Action": "Investigate and consider retraining",
+            "Retraining Status": "Pending Investigation",
+            "Human Review": "Required",
+            "Automatic Action": "Disabled",
+            "Decision Status": "Pending Human Review"
+        },
+        {
+            "Alert ID": "ALT-002",
+            "Scenario": "Data Quality Issue",
+            "Suspected Cause": "Missing or incomplete input data",
+            "Priority": "High",
+            "Proposed Action": "Correct dataset and validate data contract",
+            "Retraining Status": "Deferred Until Data Validation",
+            "Human Review": "Required",
+            "Automatic Action": "Disabled",
+            "Decision Status": "Pending Human Review"
+        }
+    ],
+    "retraining_decisions": [
+        {
+            "Alert ID": "ALT-001",
+            "Scenario": "Performance Degradation",
+            "Retraining Requirement": "Potentially Required",
+            "Reason": "Model performance is below monitoring thresholds",
+            "Next Action": "Investigate root cause and validate dataset",
+            "Dataset Approval": "Required Before Retraining",
+            "Human Approval": "Pending",
+            "Retraining Executed": "No",
+            "Automatic Promotion": "Disabled"
+        },
+        {
+            "Alert ID": "ALT-002",
+            "Scenario": "Data Quality Issue",
+            "Retraining Requirement": "Deferred",
+            "Reason": "Dataset quality must be corrected first",
+            "Next Action": "Correct missing values and validate data contract",
+            "Dataset Approval": "Required Before Retraining",
+            "Human Approval": "Pending",
+            "Retraining Executed": "No",
+            "Automatic Promotion": "Disabled"
+        }
+    ],
+    "rollback_decisions": [
+        {
+            "Alert ID": "ALT-001",
+            "Scenario": "Performance Degradation",
+            "Rollback Requirement": "Potentially Required",
+            "Reason": "Model performance is below acceptable thresholds",
+            "Previous Approved Version Available": false,
+            "Fallback Action": "Suspend AI inference and use manual verification",
+            "Human Approval": "Pending",
+            "Rollback Executed": "No",
+            "Automatic Rollback": "Disabled"
+        },
+        {
+            "Alert ID": "ALT-002",
+            "Scenario": "Data Quality Issue",
+            "Rollback Requirement": "Not Immediately Required",
+            "Reason": "Input data quality must be corrected first",
+            "Previous Approved Version Available": false,
+            "Fallback Action": "Correct input data and validate data contract",
+            "Human Approval": "Pending",
+            "Rollback Executed": "No",
+            "Automatic Rollback": "Disabled"
+        }
+    ],
+    "recovery_summary": {
+        "total_alerts_assessed": 2,
+        "root_cause_investigation_required": true,
+        "dataset_validation_required": true,
+        "dataset_approval_required": true,
+        "human_approval": "Pending",
+        "previous_approved_model_available": false,
+        "rollback_available": false,
+        "fallback_strategy": "Manual Warranty Verification",
+        "retraining_executed": false,
+        "rollback_executed": false,
+        "new_model_promoted": false,
+        "recovery_simulation_status": "Completed"
+    },
+    "governance_controls": {
+        "human_review_required": true,
+        "automatic_retraining": false,
+        "automatic_rollback": false,
+        "automatic_promotion": false,
+        "production_deployment_allowed": false
+    },
+    "limitations": [
+        "Monitoring metrics are simulated values.",
+        "No real production data was used.",
+        "Actual root causes have not been verified.",
+        "No actual model retraining was performed.",
+        "No actual rollback was performed.",
+        "No previous approved model is available.",
+        "Human approval is required before corrective action."
+    ],
+    "generated_at": "2026-12-25T06:27:13.114545+00:00"
+}

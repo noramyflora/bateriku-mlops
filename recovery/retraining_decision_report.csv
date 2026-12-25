@@ -1,0 +1,3 @@
+Alert ID,Scenario,Retraining Requirement,Reason,Next Action,Dataset Approval,Human Approval,Retraining Executed,Automatic Promotion
+ALT-001,Performance Degradation,Potentially Required,Model performance is below monitoring thresholds,Investigate root cause and validate dataset,Required Before Retraining,Pending,No,Disabled
+ALT-002,Data Quality Issue,Deferred,Dataset quality must be corrected first,Correct missing values and validate data contract,Required Before Retraining,Pending,No,Disabled

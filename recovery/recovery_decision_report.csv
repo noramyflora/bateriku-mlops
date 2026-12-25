@@ -1,0 +1,3 @@
+Alert ID,Scenario,Suspected Cause,Priority,Proposed Action,Retraining Status,Human Review,Automatic Action,Decision Status
+ALT-001,Performance Degradation,Possible model performance deterioration,High,Investigate and consider retraining,Pending Investigation,Required,Disabled,Pending Human Review
+ALT-002,Data Quality Issue,Missing or incomplete input data,High,Correct dataset and validate data contract,Deferred Until Data Validation,Required,Disabled,Pending Human Review

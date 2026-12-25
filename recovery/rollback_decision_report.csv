@@ -1,0 +1,3 @@
+Alert ID,Scenario,Rollback Requirement,Reason,Previous Approved Version Available,Fallback Action,Human Approval,Rollback Executed,Automatic Rollback
+ALT-001,Performance Degradation,Potentially Required,Model performance is below acceptable thresholds,False,Suspend AI inference and use manual verification,Pending,No,Disabled
+ALT-002,Data Quality Issue,Not Immediately Required,Input data quality must be corrected first,False,Correct input data and validate data contract,Pending,No,Disabled
