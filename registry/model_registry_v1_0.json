@@ -1,0 +1,86 @@
+{
+    "registry_version": "1.0.0",
+    "project": "Bateriku Warranty Claim Management System",
+    "dataset_version": "1.1.0",
+    "data_contract_version": "1.0.0",
+    "data_classification": "Synthetic",
+    "registered_models": [
+        {
+            "registry_id": "REG-001",
+            "model_name": "Decision Tree Classifier",
+            "model_version": "1.0.0",
+            "model_type": "Baseline Model",
+            "model_artifact": {
+                "file_name": "baseline_model_v1_0.joblib",
+                "file_size_bytes": 2641,
+                "sha256_checksum": "7f06945fd1cdb61b57253846bdd43511a867c41056471f888467a55e6c5570fd"
+            },
+            "preprocessor_artifact": {
+                "file_name": "baseline_preprocessor_v1_0.joblib",
+                "file_size_bytes": 3116,
+                "sha256_checksum": "0fdbe2a3b860a2cf8c1d9ced2b3bedb3185a8eeb7bb932f23e878084d38be60f"
+            },
+            "manifest": "baseline_model_manifest_v1_0.json",
+            "repository_path": "models/baseline/",
+            "evaluation_metrics": {
+                "accuracy": 1.0,
+                "precision_weighted": 1.0,
+                "recall_weighted": 1.0,
+                "f1_score_weighted": 1.0,
+                "f1_score_macro": 1.0
+            },
+            "cv_mean_accuracy": 0.9875,
+            "selection_status": "Selected",
+            "approval_reference": "MAP-001",
+            "approval_status": "Approved for Simulation Only",
+            "production_approval": "Not Approved",
+            "deployment_status": "Not Deployed"
+        },
+        {
+            "registry_id": "REG-002",
+            "model_name": "Random Forest Classifier",
+            "model_version": "1.1.0",
+            "model_type": "Candidate Model",
+            "model_artifact": {
+                "file_name": "candidate_model_v1_1.joblib",
+                "file_size_bytes": 327377,
+                "sha256_checksum": "09f3a076dac79d31b5bcd77193b102e8ca80ef511e337c298a842c236f561147"
+            },
+            "preprocessor_artifact": {
+                "file_name": "candidate_preprocessor_v1_1.joblib",
+                "file_size_bytes": 3116,
+                "sha256_checksum": "0fdbe2a3b860a2cf8c1d9ced2b3bedb3185a8eeb7bb932f23e878084d38be60f"
+            },
+            "manifest": "candidate_model_manifest_v1_1.json",
+            "repository_path": "models/candidate/",
+            "evaluation_metrics": {
+                "accuracy": 1.0,
+                "precision_weighted": 1.0,
+                "recall_weighted": 1.0,
+                "f1_score_weighted": 1.0,
+                "f1_score_macro": 1.0
+            },
+            "cv_mean_accuracy": 0.9791666666666666,
+            "selection_status": "Not Promoted",
+            "approval_status": "Not Approved for Promotion",
+            "production_approval": "Not Approved",
+            "deployment_status": "Not Deployed"
+        }
+    ],
+    "selected_model": {
+        "registry_id": "REG-001",
+        "model_name": "Decision Tree Classifier",
+        "model_version": "1.0.0",
+        "decision_reference": "MSD-001",
+        "approval_reference": "MAP-001"
+    },
+    "registry_controls": {
+        "version_control": "GitHub",
+        "artifact_integrity": "SHA-256",
+        "artifact_verification": "PASS",
+        "human_approval_required": true,
+        "automatic_promotion": false,
+        "production_deployment_allowed": false
+    },
+    "generated_at": "2026-12-25T05:56:33.446605+00:00"
+}
