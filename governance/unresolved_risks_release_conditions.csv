@@ -1,0 +1,10 @@
+Risk ID,Unresolved Risk,Severity,Release Condition,Responsible Role,Status,Production Blocker
+UR-001,Synthetic dataset limitation,High,Validate using representative real-world warranty data,Model Owner,OPEN,True
+UR-002,Real-world model reliability,High,Conduct independent real-world model evaluation,Model Owner,OPEN,True
+UR-003,Demographic fairness not verified,High,Conduct appropriate fairness assessment,Governance Reviewer,OPEN,True
+UR-004,Battery brand fairness not verified,Medium,Compare model errors across battery brands,Model Owner,OPEN,True
+UR-005,Prediction confidence reliability,High,Evaluate prediction confidence calibration,Model Owner,OPEN,True
+UR-006,Production environment compatibility,High,Verify dependencies in an independent environment,Technical Reviewer,OPEN,True
+UR-007,Operational governance effectiveness,High,Verify human oversight and manual fallback in practice,Governance Reviewer,OPEN,True
+UR-008,Customer data privacy and security,High,Complete privacy and security assessment before real data use,Authorized Approver,OPEN,True
+UR-009,Formal production release approval,High,Obtain documented approval after all blockers are resolved,Authorized Approver,OPEN,True

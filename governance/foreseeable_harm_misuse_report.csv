@@ -1,0 +1,9 @@
+Risk ID,Risk Category,Risk Description,Potential Impact,Severity,Mitigation,Risk Status
+HM-001,Customer Harm,Incorrect rejection of eligible warranty claim,Customer financial loss,High,Mandatory human review before claim rejection,MITIGATION DEFINED
+HM-002,Business Harm,Incorrect approval of ineligible claim,Unnecessary warranty replacement cost,High,Verify warranty records and inspection results,MITIGATION DEFINED
+HM-003,Operational Harm,Incorrect pending recommendation,Delay in warranty claim processing,Medium,Manual review and follow-up,MITIGATION DEFINED
+HM-004,Automation Bias,Staff blindly accept AI recommendations,Incorrect final warranty decision,High,Human reviewer retains final decision authority,MITIGATION DEFINED
+HM-005,Data Privacy,Unauthorized use of customer information,Customer privacy violation,High,Access control and personal data protection,MITIGATION DEFINED
+HM-006,Model Misuse,Use of academic model in production,Unverified real-world decisions,High,Prohibit production deployment,MITIGATION DEFINED
+HM-007,Prediction Confidence,Treating high confidence as guaranteed accuracy,Overconfidence in AI recommendations,High,Communicate prediction confidence limitations,MITIGATION DEFINED
+HM-008,System Failure,Model or inference process failure,Disruption of warranty verification,Medium,Use manual warranty verification fallback,MITIGATION DEFINED

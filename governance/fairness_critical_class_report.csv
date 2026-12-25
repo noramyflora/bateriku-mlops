@@ -1,0 +1,7 @@
+Assessment ID,Assessment Area,Finding,Assessment Status,Required Action
+FA-001,Rejected Claim Recall,Minimum threshold achieved,PASS,Monitor critical-class performance
+FA-002,Demographic Fairness,Demographic fairness not evaluated,NOT VERIFIED,Conduct appropriate fairness assessment
+FA-003,Battery Brand Fairness,Performance across battery brands not evaluated,NOT VERIFIED,Compare model errors across battery brands
+FA-004,Dataset Representativeness,Synthetic dataset only,LIMITATION,Validate using representative real-world data
+FA-005,Incorrect Claim Rejection,Potential customer harm identified,RISK IDENTIFIED,Require human review before rejection
+FA-006,Real-World Fairness,Real-world fairness has not been verified,NOT VERIFIED,Complete fairness assessment before production

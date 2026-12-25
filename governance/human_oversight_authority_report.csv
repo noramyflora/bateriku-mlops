@@ -1,0 +1,12 @@
+Control ID,Activity,Responsible Role,Authority,Human Oversight,Control Status
+HO-001,Warranty Claim Data Collection,Admin / Claim Staff,Collect and verify input information,Required,DEFINED
+HO-002,AI Claim Prediction,AI Model,Provide preliminary recommendation only,Required,DEFINED
+HO-003,Warranty Claim Approval,Human Reviewer,Approve eligible warranty claim,Required,DEFINED
+HO-004,Warranty Claim Rejection,Human Reviewer,Verify evidence before rejecting claim,Required,DEFINED
+HO-005,Pending Claim Review,Human Reviewer,Request additional information,Required,DEFINED
+HO-006,AI Recommendation Override,Human Reviewer,Override incorrect AI recommendation,Required,DEFINED
+HO-007,Inference Failure Handling,Admin / Claim Staff,Perform manual warranty verification,Required,DEFINED
+HO-008,Model Retraining,Model Owner,Review and authorize retraining,Required,DEFINED
+HO-009,Model Rollback,Model Owner,Review and authorize rollback,Required,DEFINED
+HO-010,Model Promotion and Release,Authorized Approver,Review release readiness and risks,Required,DEFINED
+HO-011,Production Deployment,Authorized Approver,Deployment prohibited for current model,Required,BLOCKED
