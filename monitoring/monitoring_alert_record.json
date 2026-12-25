@@ -1,0 +1,63 @@
+{
+    "monitoring_id": "MON-001",
+    "deployment_reference": "DEP-001",
+    "model_name": "Decision Tree Classifier",
+    "model_version": "1.0.0",
+    "dataset_version": "1.1.0",
+    "environment": "Academic Simulation",
+    "data_classification": "Synthetic",
+    "metrics_source": "Simulated Values",
+    "summary": {
+        "total_scenarios": 3,
+        "passed_scenarios": 1,
+        "alert_scenarios": 2,
+        "total_alerts": 2
+    },
+    "alerts": [
+        {
+            "alert_id": "ALT-001",
+            "monitoring_reference": "MON-001",
+            "deployment_reference": "DEP-001",
+            "scenario_id": "MON-S02",
+            "scenario": "Performance Degradation",
+            "failed_checks": [
+                "Accuracy",
+                "Mean Confidence",
+                "Accuracy Drop"
+            ],
+            "model_version": "1.0.0",
+            "alert_status": "Open",
+            "human_review_required": true,
+            "automatic_retraining": false,
+            "automatic_rollback": false
+        },
+        {
+            "alert_id": "ALT-002",
+            "monitoring_reference": "MON-001",
+            "deployment_reference": "DEP-001",
+            "scenario_id": "MON-S03",
+            "scenario": "Data Quality Issue",
+            "failed_checks": [
+                "Missing Value Rate"
+            ],
+            "model_version": "1.0.0",
+            "alert_status": "Open",
+            "human_review_required": true,
+            "automatic_retraining": false,
+            "automatic_rollback": false
+        }
+    ],
+    "governance_controls": {
+        "human_review_required": true,
+        "automatic_retraining": false,
+        "automatic_rollback": false,
+        "production_deployment_allowed": false
+    },
+    "limitations": [
+        "Monitoring metrics are simulated values.",
+        "No real production data was used.",
+        "Actual model drift has not been verified.",
+        "Human review is required before corrective action."
+    ],
+    "generated_at": "2026-12-25T06:16:51.520525+00:00"
+}

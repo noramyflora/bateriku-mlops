@@ -1,0 +1,21 @@
+{
+    "monitoring_id": "MON-001",
+    "deployment_reference": "DEP-001",
+    "model_name": "Decision Tree Classifier",
+    "model_version": "1.0.0",
+    "dataset_version": "1.1.0",
+    "environment": "Academic Simulation",
+    "data_classification": "Synthetic",
+    "thresholds": {
+        "minimum_accuracy": 0.9,
+        "minimum_mean_confidence": 0.8,
+        "maximum_missing_value_rate": 0.05,
+        "maximum_accuracy_drop": 0.05
+    },
+    "governance_controls": {
+        "human_review_required": true,
+        "automatic_retraining": false,
+        "automatic_promotion": false,
+        "production_deployment_allowed": false
+    }
+}
