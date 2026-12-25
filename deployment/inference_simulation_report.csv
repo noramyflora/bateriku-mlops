@@ -1,0 +1,6 @@
+Simulation ID,Actual Status,Predicted Status,Model Confidence (%),Model Version,Human Verification,Prediction Match
+SIM-001,Pending,Pending,100.0,1.0.0,Required,YES
+SIM-002,Approved,Approved,100.0,1.0.0,Required,YES
+SIM-003,Approved,Approved,100.0,1.0.0,Required,YES
+SIM-004,Approved,Approved,100.0,1.0.0,Required,YES
+SIM-005,Approved,Approved,100.0,1.0.0,Required,YES

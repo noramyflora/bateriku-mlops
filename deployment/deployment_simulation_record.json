@@ -1,0 +1,52 @@
+{
+    "deployment_id": "DEP-001",
+    "project": "Bateriku Warranty Claim Management System",
+    "environment": "Academic Simulation",
+    "deployment_type": "Simulated Deployment",
+    "model_information": {
+        "model_name": "Decision Tree Classifier",
+        "model_version": "1.0.0",
+        "dataset_version": "1.1.0",
+        "data_contract_version": "1.0.0",
+        "data_classification": "Synthetic"
+    },
+    "governance_references": {
+        "model_selection": "MSD-001",
+        "model_approval": "MAP-001",
+        "model_registry": "REG-001"
+    },
+    "verification": {
+        "deployment_readiness": "PASS",
+        "model_integrity": "PASS",
+        "preprocessor_integrity": "PASS",
+        "model_sha256": "7f06945fd1cdb61b57253846bdd43511a867c41056471f888467a55e6c5570fd",
+        "preprocessor_sha256": "0fdbe2a3b860a2cf8c1d9ced2b3bedb3185a8eeb7bb932f23e878084d38be60f"
+    },
+    "simulation_results": {
+        "total_records": 5,
+        "matching_predictions": 5,
+        "simulation_accuracy": 1.0,
+        "inference_status": "SUCCESS",
+        "tested_classes": [
+            "Approved",
+            "Pending"
+        ]
+    },
+    "deployment_status": {
+        "simulation_status": "Completed",
+        "approval_status": "Approved for Simulation Only",
+        "candidate_promotion": "Not Promoted",
+        "production_approval": "Not Approved",
+        "production_deployment": "Not Deployed",
+        "human_verification": "Required"
+    },
+    "limitations": [
+        "Simulation uses synthetic data only.",
+        "Simulation reuses existing testing records.",
+        "Only five records were used for inference simulation.",
+        "Not all target classes were covered.",
+        "Real-world performance has not been verified.",
+        "Human verification is required for actual warranty claims."
+    ],
+    "generated_at": "2026-12-25T06:08:05.130108+00:00"
+}
