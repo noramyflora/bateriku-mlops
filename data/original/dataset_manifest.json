@@ -1,0 +1,30 @@
+{
+    "dataset_name": "Bateriku Synthetic Warranty Claims",
+    "dataset_version": "1.0.0",
+    "source": "MCI1014 Assignment 2",
+    "data_classification": "Synthetic",
+    "file_name": "sample_input.csv",
+    "file_path": "data/original/sample_input.csv",
+    "source_url": "https://raw.githubusercontent.com/noramyflora/bateriku-mlops/main/data/original/sample_input.csv",
+    "total_records": 6,
+    "total_columns": 6,
+    "columns": [
+        "claim_id",
+        "battery_brand",
+        "warranty_months",
+        "battery_age_months",
+        "inspection_status",
+        "claim_status"
+    ],
+    "file_size_bytes": 313,
+    "sha256_checksum": "0704ac8bba62a5d550656027856c19f86ef8217e0e174e10c3044022da26a2de",
+    "data_contract": {
+        "file_name": "warranty_claims_v1.json",
+        "version": "1.0.0",
+        "sha256_checksum": "fbb78a90cdff341be3da5cb4e0c8344d1c5b409527dd6c883fce5abdf0b54e70"
+    },
+    "validation_status": "PASS",
+    "integrity_status": "PASS",
+    "random_seed": 42,
+    "generated_at": "2026-12-25T03:44:45.429982+00:00"
+}
