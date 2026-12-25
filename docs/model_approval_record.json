@@ -1,0 +1,44 @@
+{
+    "approval_id": "MAP-001",
+    "decision_reference": "MSD-001",
+    "project": "Bateriku Warranty Claim Management System",
+    "selected_model": "Decision Tree Classifier",
+    "model_version": "1.0.0",
+    "dataset_version": "1.1.0",
+    "data_classification": "Synthetic",
+    "approval_gate": {
+        "criteria": {
+            "Test Accuracy": true,
+            "Weighted F1-Score": true,
+            "CV Mean Accuracy": true,
+            "Reproducibility": true,
+            "Model Integrity": true,
+            "Preprocessor Integrity": true,
+            "Synthetic Data Classification": true
+        },
+        "overall_status": "PASS"
+    },
+    "approval_decision": {
+        "approval_type": "Academic Simulation",
+        "approval_status": "Approved for Simulation Only",
+        "approved_by": "Project Author - Simulated Reviewer",
+        "human_confirmation": "Confirmed for Simulation",
+        "candidate_promotion": "Not Promoted",
+        "production_approval": "Not Approved",
+        "deployment_status": "Not Deployed"
+    },
+    "justification": [
+        "All model approval gate criteria passed.",
+        "Baseline achieved 100% test accuracy.",
+        "Baseline achieved 98.75% mean CV accuracy.",
+        "Baseline provides better explainability.",
+        "Candidate model provides no sufficient improvement."
+    ],
+    "limitations": [
+        "Model evaluated using synthetic data only.",
+        "Real-world performance has not been verified.",
+        "Approval is for academic simulation only.",
+        "Human verification is required for actual warranty claims."
+    ],
+    "approved_at": "2026-12-25T05:51:56.668924+00:00"
+}
