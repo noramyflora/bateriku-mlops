@@ -86,6 +86,7 @@ flowchart TD
 | [governance](governance/) | Responsible AI and release governance |
 | [models](models/) | Baseline and candidate model artifacts |
 | [monitoring](monitoring/) | Model monitoring controls |
+| [notebooks](notebooks/) | Google Colab implementation and execution evidence |
 | [packaging](packaging/) | Verified model package |
 | [recovery](recovery/) | Recovery and rollback controls |
 | [registry](registry/) | Model registry and version records |
@@ -276,6 +277,7 @@ formal approval has been granted.
 | Model Package | [View Package](packaging/) |
 | Verification Evidence | [View Evidence](verification/) |
 | Governance Evidence | [View Evidence](governance/) |
+| Google Colab Notebook | [View Notebook](notebooks/MCI1014_Assignment3_MLOps.ipynb) |
 
 ## 15. Reproducibility
 
@@ -290,6 +292,16 @@ loading and academic verification.
 
 The original Google Colab notebook should be retained
 as supporting execution evidence.
+### Google Colab Implementation
+
+The original implementation notebook is maintained in the repository as supporting evidence for the MLOps lifecycle.
+
+- [View Google Colab Notebook](notebooks/MCI1014_Assignment3_MLOps.ipynb)
+- [Notebook Documentation](notebooks/README.md)
+
+The notebook contains Python implementation, model training, evaluation, testing, verification and governance assessment outputs.
+
+All activities were conducted using synthetic data in an academic simulation environment.
 
 ## 16. Academic Disclaimer
 
