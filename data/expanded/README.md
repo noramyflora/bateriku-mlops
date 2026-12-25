@@ -52,3 +52,27 @@ claim prediction accuracy.
 - warranty_claims_v1_1.csv
 - dataset_manifest_v1_1.json
 - README.md
+
+## Approval Status
+
+- Approval status: Approved (Simulated)
+- Change request ID: DCR-001
+- Approval ID: DAP-001
+- Approval date: 25 December 2026
+- Technical validation: PASS
+- Original records preserved: PASS
+- Approval type: Simulated Approval for Academic Purposes
+
+The expanded dataset version 1.1.0 has passed technical
+validation and received simulated approval for academic
+experimentation.
+
+This approval does not represent actual organizational
+or lecturer approval.
+
+### Related Documentation
+
+- [Dataset Change Request](../../docs/dataset_change_request.md)
+- [Dataset Approval Record](../../docs/dataset_approval.md)
+
+
