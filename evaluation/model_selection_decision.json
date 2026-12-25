@@ -1,0 +1,45 @@
+{
+    "decision_id": "MSD-001",
+    "project": "Bateriku Warranty Claim Management System",
+    "dataset_version": "1.1.0",
+    "data_classification": "Synthetic",
+    "baseline_model": {
+        "name": "Decision Tree Classifier",
+        "version": "1.0.0",
+        "test_accuracy": 1.0,
+        "cv_mean_accuracy": 0.9875,
+        "cv_mean_f1_macro": 0.9897165458141067
+    },
+    "candidate_model": {
+        "name": "Random Forest Classifier",
+        "version": "1.1.0",
+        "test_accuracy": 1.0,
+        "cv_mean_accuracy": 0.9791666666666666,
+        "cv_mean_f1_macro": 0.9827306181475212
+    },
+    "selection_decision": {
+        "selected_model": "Decision Tree Classifier",
+        "selected_version": "1.0.0",
+        "decision": "Retain Baseline Model",
+        "candidate_promotion": "Not Promoted",
+        "justification": [
+            "Both models achieved identical test accuracy.",
+            "Baseline achieved higher mean CV accuracy.",
+            "Baseline achieved higher mean CV F1 Macro.",
+            "Baseline has lower model complexity.",
+            "Baseline provides better explainability.",
+            "Candidate has slightly lower CV accuracy variation.",
+            "Candidate provides no sufficient performance improvement."
+        ]
+    },
+    "limitations": [
+        "Both models were evaluated using synthetic data.",
+        "Perfect test accuracy may reflect synthetic data generation rules.",
+        "The performance difference is small.",
+        "Real-world performance has not been verified.",
+        "Human verification is required for actual warranty approval."
+    ],
+    "approval_status": "Pending Approval",
+    "deployment_status": "Not Deployed",
+    "generated_at": "2026-12-25T05:22:24.453012+00:00"
+}

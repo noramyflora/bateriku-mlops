@@ -1,0 +1,14 @@
+Evaluation Metric,Baseline - Decision Tree,Candidate - Random Forest
+Model Version,1.0.0,1.1.0
+Test Accuracy,1.0,1.0
+Precision Weighted,1.0,1.0
+Recall Weighted,1.0,1.0
+F1 Score Weighted,1.0,1.0
+F1 Score Macro,1.0,1.0
+CV Mean Accuracy,0.9875,0.9792
+CV Accuracy Std Dev,0.025,0.0228
+CV Mean F1 Weighted,0.9875,0.9792
+CV Mean F1 Macro,0.9897,0.9827
+Number of Trees,1,100
+Explainability,High,Moderate
+Model Complexity,Low,Higher
