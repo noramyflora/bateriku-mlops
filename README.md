@@ -45,20 +45,33 @@ decisions remain under human authority.
 
 ```mermaid
 flowchart TD
-    A[Experiment Planning] --> B[Data Contract and Validation]
-    B --> C[Dataset Versioning and Approval]
-    C --> D[Baseline Model Training]
-    D --> E[Candidate Model Training]
-    E --> F[Model Evaluation and Selection]
-    F --> G[Model Approval and Registry]
-    G --> H[Deployment Simulation]
-    H --> I[Monitoring and Recovery Controls]
-    I --> J[Model Packaging]
-    J --> K[Model Verification]
-    K --> L[Responsible AI and Governance]
-    L --> M{Release Decision}
-    M --> N[Academic Simulation: Conditional GO]
-    M --> O[Production Deployment: NO-GO]
+    A["Experiment Plan"] --> B["Data Validation"]
+    B --> C["Dataset Versioning"]
+    C --> D["Baseline Training"]
+    D --> E["Candidate Training"]
+    E --> F["Model Evaluation"]
+    F --> G["Model Registry"]
+    G --> H["Deployment Simulation"]
+    H --> I["Monitoring and Recovery"]
+    I --> J["Model Packaging"]
+    J --> K["Model Verification"]
+    K --> L["AI Governance"]
+    L --> M{"Release Decision"}
+    M --> N["Academic: Conditional GO"]
+    M --> O["Production: NO-GO"]
+
+    classDef data fill:#DBEAFE,stroke:#2563EB,color:#111827
+    classDef model fill:#EDE9FE,stroke:#7C3AED,color:#111827
+    classDef operation fill:#FEF3C7,stroke:#D97706,color:#111827
+    classDef verify fill:#CCFBF1,stroke:#0D9488,color:#111827
+
+    class A,B,C data
+    class D,E,F,G model
+    class H,I operation
+    class J,K,L verify
+
+    style N fill:#DCFCE7,stroke:#16A34A,color:#166534
+    style O fill:#FEE2E2,stroke:#DC2626,color:#991B1B
 ```
 
 ## 5. Repository Structure
