@@ -1,0 +1,18 @@
+Test Category,Test ID,Scenario,Expected Result,Actual Result,Test Status,Validation Errors,Checksum Match
+Data Contract Validation,TC-001,Valid Dataset,Accepted,Accepted,PASS,[],
+Data Contract Validation,TC-002,Missing Required Field,Rejected,Rejected,PASS,"[""Missing columns: {'claim_id'}""]",
+Data Contract Validation,TC-003,Invalid Data Type,Rejected,Rejected,PASS,['warranty_months: Invalid integer type'],
+Data Contract Validation,TC-004,Duplicate Record,Rejected,Rejected,PASS,['claim_id: Duplicate values detected'],
+Model Artifact Integrity,TC-005,Original Model Integrity,Accepted,Accepted,PASS,,True
+Model Artifact Integrity,TC-006,Original Preprocessor Integrity,Accepted,Accepted,PASS,,True
+Model Artifact Integrity,TC-007,Modified Model Artifact,Rejected,Rejected,PASS,,False
+Model Artifact Integrity,TC-008,Modified Preprocessor Artifact,Rejected,Rejected,PASS,,False
+Model Inference Validation,TC-009,Valid Model Inference,Successful,Successful,PASS,,
+Model Inference Validation,TC-010,Prediction Output Validation,Valid Claim Status,Valid Claim Status,PASS,,
+Model Inference Validation,TC-011,Prediction Confidence Validation,Between 0 and 1,Valid,PASS,,
+Model Inference Validation,TC-012,Prediction Consistency,Identical Predictions,Identical,PASS,,
+Governance and Deployment Control,TC-013,Production Deployment Control,Blocked,Blocked,PASS,,
+Governance and Deployment Control,TC-014,Human Review Requirement,Required,Required,PASS,,
+Governance and Deployment Control,TC-015,Automatic Retraining Control,Disabled,Disabled,PASS,,
+Governance and Deployment Control,TC-016,Automatic Rollback Control,Disabled,Disabled,PASS,,
+Governance and Deployment Control,TC-017,Automatic Model Promotion Control,Disabled,Disabled,PASS,,

@@ -1,0 +1,5 @@
+Test Category,Total Tests,Passed Tests,Failed Tests
+Data Contract Validation,4,4,0
+Model Artifact Integrity,4,4,0
+Model Inference Validation,4,4,0
+Governance and Deployment Control,5,5,0

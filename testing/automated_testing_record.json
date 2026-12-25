@@ -1,0 +1,67 @@
+{
+    "testing_id": "TEST-001",
+    "project": "Bateriku Warranty Claim Management System",
+    "model_name": "Decision Tree Classifier",
+    "model_version": "1.0.0",
+    "dataset_version": "1.1.0",
+    "data_contract_version": "1.0.0",
+    "environment": "Academic Simulation",
+    "data_classification": "Synthetic",
+    "governance_references": {
+        "model_approval": "MAP-001",
+        "deployment": "DEP-001",
+        "monitoring": "MON-001",
+        "recovery": "REC-001"
+    },
+    "testing_results": {
+        "total_tests": 17,
+        "passed_tests": 17,
+        "failed_tests": 0,
+        "pass_rate": 1.0,
+        "test_coverage_complete": true,
+        "overall_status": "PASS"
+    },
+    "category_results": [
+        {
+            "Test Category": "Data Contract Validation",
+            "Total Tests": 4,
+            "Passed Tests": 4,
+            "Failed Tests": 0
+        },
+        {
+            "Test Category": "Model Artifact Integrity",
+            "Total Tests": 4,
+            "Passed Tests": 4,
+            "Failed Tests": 0
+        },
+        {
+            "Test Category": "Model Inference Validation",
+            "Total Tests": 4,
+            "Passed Tests": 4,
+            "Failed Tests": 0
+        },
+        {
+            "Test Category": "Governance and Deployment Control",
+            "Total Tests": 5,
+            "Passed Tests": 5,
+            "Failed Tests": 0
+        }
+    ],
+    "governance_controls": {
+        "human_verification_required": true,
+        "production_deployment_allowed": false,
+        "automatic_retraining": false,
+        "automatic_rollback": false,
+        "automatic_promotion": false
+    },
+    "limitations": [
+        "Testing uses synthetic data only.",
+        "Inference testing uses five existing test records.",
+        "Governance tests verify configuration settings.",
+        "Production enforcement has not been tested.",
+        "Real-world model performance has not been verified.",
+        "Passing all tests does not establish production readiness.",
+        "Human verification remains required."
+    ],
+    "generated_at": "2026-12-25T06:46:40.310476+00:00"
+}
