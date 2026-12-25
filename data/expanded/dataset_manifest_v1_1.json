@@ -34,7 +34,12 @@
     "change_description": "Expanded the original dataset from 6 to 300 records by adding 294 synthetic records without modifying the original records.",
     "validation_status": "PASS",
     "original_records_preserved": "PASS",
-    "approval_status": "Pending Approval",
+    "approval_status": "Approved (Simulated)",
+"approval_id": "DAP-001",
+"change_request_id": "DCR-001",
+"approval_date": "2026-12-25",
+"approval_type": "Simulated Approval for Academic Purposes",
+"approval_reference": "docs/dataset_approval.md",
     "random_seed": 42,
     "generated_at": "2026-12-25T04:06:15.545549+00:00"
 }
